@@ -1,6 +1,6 @@
+import Main from "~/component";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
-
+import { Button } from "~/components/ui/button";
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "New React Router App" },
@@ -9,5 +9,9 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <div>
+      <Main />
+    </div>
+  );
 }
